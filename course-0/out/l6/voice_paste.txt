@@ -1,0 +1,35 @@
+COURSE 0 · LESSON 6: Git: commit, push and pull  (voice: Bella, same settings)
+
+
+
+===== PART 1: slides 1-4 =====
+
+Every AI project you'll ever see lives in Git, and most of them on GitHub. Git saves every version of your work, so you can always go back. GitHub keeps a copy online, so you can share it and never lose it. Today you learn the handful of commands you'll use every day.
+
+You've probably seen folders like this: model final, model final v2, model final real. Which one worked? Nobody remembers. With Git you keep one file. Every version is saved, each with a short note saying what changed, and you can go back to any of them.
+
+Three words. A repository, or repo, is a project folder that Git is watching. A commit is a saved snapshot of that folder, with a short message. And a remote is a copy of the repo somewhere else, usually on GitHub.
+
+Before your first commit, tell Git who you are. git config, dash dash global, user dot name, then your name in quotes. Then the same for user dot email. You do this once per machine, and every commit you make will carry your name.
+
+
+===== PART 2: slides 5-8 =====
+
+To start, make a folder, move into it, and run git init. Git creates a hidden folder called dot git, where it keeps the whole history. Then git status: the command you'll run most. It tells you what has changed since your last commit.
+
+Saving a version takes two steps. First, git add, followed by the files you want to include. Then git commit, dash m, with a short message in quotes. Think of add as putting things in the box, and commit as sealing the box and writing a label on it.
+
+git log shows your history. Add dash dash oneline for one line per commit: a short code that identifies it, and your message. Good messages say what changed, like fix the data path. That's why your notes matter: they're how you find your way back.
+
+Git and GitHub are different things. Git is the tool on your machine that keeps the history. GitHub is a website that stores repositories online. It's your backup, your portfolio, and where you'll find the code for almost every AI paper and library.
+
+
+===== PART 3: slides 9-12 =====
+
+Three commands connect you to GitHub. git clone, followed by a repo's web address, copies a whole project to your machine, history included. git push sends your new commits up to GitHub. And git pull brings down commits that others, or you on another machine, have pushed.
+
+One rule protects you. Never commit passwords, API keys, or large datasets. List them in a file called dot gitignore, and Git will leave them alone. Anything you push to a public repo, the whole world can read, and it stays in the history.
+
+In the lab, you'll make a repository in Colab, commit twice, read your history, and clone a real project from GitHub. Prompts and hints, never the full answer.
+
+Let's recap. Git saves every version of your work, and GitHub keeps a copy online. Your daily loop is status, add, commit. Clone copies a project, push sends your commits up, and pull brings new ones down. And never commit secrets. Take the quiz, and next time we look at installing software properly.

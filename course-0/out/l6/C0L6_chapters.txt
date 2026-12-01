@@ -1,0 +1,12 @@
+0:00 Course 0 · Lesson 6: Git: commit, push and pull
+0:19 Why not just save files?
+0:38 Three words to know
+0:57 Tell Git who you are
+1:12 Start a repository
+1:29 Add, then commit
+1:48 Look at the history
+2:06 GitHub: your copy online
+2:24 Clone, push and pull
+2:43 Keep secrets and big data out
+3:02 Your guided lab
+3:14 Recap and your quiz

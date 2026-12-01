@@ -1,0 +1,102 @@
+{
+ "mp3": "/home/claude/c00/out/l6/audio/part2.mp3",
+ "duration": 68.5975,
+ "sents": [
+  {
+   "slide": 5,
+   "text": "To start, make a folder, move into it, and run git init.",
+   "start": 0.0,
+   "end": 4.203
+  },
+  {
+   "slide": 5,
+   "text": "Git creates a hidden folder called dot git, where it keeps the whole history.",
+   "start": 4.757,
+   "end": 10.323
+  },
+  {
+   "slide": 5,
+   "text": "Then git status: the command you'll run most.",
+   "start": 10.525,
+   "end": 13.277
+  },
+  {
+   "slide": 5,
+   "text": "It tells you what has changed since your last commit.",
+   "start": 13.71,
+   "end": 16.256
+  },
+  {
+   "slide": 6,
+   "text": "Saving a version takes two steps.",
+   "start": 16.867,
+   "end": 18.867
+  },
+  {
+   "slide": 6,
+   "text": "First, git add, followed by the files you want to include.",
+   "start": 19.307,
+   "end": 23.971
+  },
+  {
+   "slide": 6,
+   "text": "Then git commit, dash m, with a short message in quotes.",
+   "start": 24.218,
+   "end": 27.811
+  },
+  {
+   "slide": 6,
+   "text": "Think of add as putting things in the box, and commit as sealing the box and writing a label on it.",
+   "start": 28.362,
+   "end": 34.139
+  },
+  {
+   "slide": 7,
+   "text": "git log shows your history.",
+   "start": 34.682,
+   "end": 36.291
+  },
+  {
+   "slide": 7,
+   "text": "Add dash dash oneline for one line per commit: a short code that identifies it, and your message.",
+   "start": 36.877,
+   "end": 43.51
+  },
+  {
+   "slide": 7,
+   "text": "Good messages say what changed, like fix the data path.",
+   "start": 44.076,
+   "end": 47.715
+  },
+  {
+   "slide": 7,
+   "text": "That's why your notes matter: they're how you find your way back.",
+   "start": 48.286,
+   "end": 51.686
+  },
+  {
+   "slide": 8,
+   "text": "Git and GitHub are different things.",
+   "start": 52.313,
+   "end": 54.483
+  },
+  {
+   "slide": 8,
+   "text": "Git is the tool on your machine that keeps the history.",
+   "start": 54.913,
+   "end": 57.819
+  },
+  {
+   "slide": 8,
+   "text": "GitHub is a website that stores repositories online.",
+   "start": 58.376,
+   "end": 61.672
+  },
+  {
+   "slide": 8,
+   "text": "It's your backup, your portfolio, and where you'll find the code for almost every AI paper and library.",
+   "start": 62.126,
+   "end": 68.366
+  }
+ ]
+}

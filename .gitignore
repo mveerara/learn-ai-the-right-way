@@ -1,0 +1,15 @@
+*.mp4
+*.wav
+*.pyc
+__pycache__/
+*.tar.gz
+.env
+*secret*
+*credentials*
+responses*.csv
+# Built lesson and quiz pages contain the answer key; they are published as Claude pages, not kept here.
+page.html
+pages/*.html
+arjun/src_*/
+pipeline/lesson3.html
+test_pages.py

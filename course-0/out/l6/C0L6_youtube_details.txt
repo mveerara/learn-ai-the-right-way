@@ -1,0 +1,29 @@
+==================== COURSE 0 · LESSON 6 ====================
+Title: Git and GitHub for Complete Beginners: Commit, Push and Pull | Course 0, Lesson 6
+
+Description:
+Git and GitHub from zero: repositories, commits, your daily status-add-commit loop, clone, push and pull, and how to keep secrets out of your repo.
+
+▶ Guided lab, quiz and FAQ: https://claude.ai/artifact/7oEUKqDr4euuCxxuCJ5ktr
+▶ Stuck? Ask Arjun, our FAQ guide: https://claude.ai/artifact/6ykEguQuoSDHw2rMSKryVF
+▶ Previous lesson: https://youtu.be/zoVtKfFzXkA
+▶ New here? Start with: https://youtu.be/W5zVEoP0nb0
+▶ Next: Installing software, coming soon. Subscribe so you don't miss it.
+
+Chapters:
+0:00 Course 0 · Lesson 6: Git: commit, push and pull
+0:19 Why not just save files?
+0:38 Three words to know
+0:57 Tell Git who you are
+1:12 Start a repository
+1:29 Add, then commit
+1:48 Look at the history
+2:06 GitHub: your copy online
+2:24 Clone, push and pull
+2:43 Keep secrets and big data out
+3:02 Your guided lab
+3:14 Recap and your quiz
+
+Ria is the channel's animated presenter, with an AI-generated voice. The course is written and designed by Mukund Veeraraghavan.
+
+#LearnAI #Git #GitHub

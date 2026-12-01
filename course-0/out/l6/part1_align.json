@@ -1,0 +1,108 @@
+{
+ "mp3": "/home/claude/c00/out/l6/audio/part1.mp3",
+ "duration": 69.433469,
+ "sents": [
+  {
+   "slide": 1,
+   "text": "Every AI project you'll ever see lives in Git, and most of them on GitHub.",
+   "start": 0.0,
+   "end": 4.689
+  },
+  {
+   "slide": 1,
+   "text": "Git saves every version of your work, so you can always go back.",
+   "start": 5.155,
+   "end": 8.908
+  },
+  {
+   "slide": 1,
+   "text": "GitHub keeps a copy online, so you can share it and never lose it.",
+   "start": 9.417,
+   "end": 13.284
+  },
+  {
+   "slide": 1,
+   "text": "Today you learn the handful of commands you'll use every day.",
+   "start": 13.936,
+   "end": 17.591
+  },
+  {
+   "slide": 2,
+   "text": "You've probably seen folders like this: model final, model final v2, model final real.",
+   "start": 18.206,
+   "end": 24.444
+  },
+  {
+   "slide": 2,
+   "text": "Which one worked?",
+   "start": 24.948,
+   "end": 25.674
+  },
+  {
+   "slide": 2,
+   "text": "Nobody remembers.",
+   "start": 26.117,
+   "end": 27.127
+  },
+  {
+   "slide": 2,
+   "text": "With Git you keep one file.",
+   "start": 27.773,
+   "end": 29.869
+  },
+  {
+   "slide": 2,
+   "text": "Every version is saved, each with a short note saying what changed, and you can go back to any of them.",
+   "start": 30.383,
+   "end": 36.451
+  },
+  {
+   "slide": 3,
+   "text": "Three words.",
+   "start": 37.279,
+   "end": 38.138
+  },
+  {
+   "slide": 3,
+   "text": "A repository, or repo, is a project folder that Git is watching.",
+   "start": 38.719,
+   "end": 43.138
+  },
+  {
+   "slide": 3,
+   "text": "A commit is a saved snapshot of that folder, with a short message.",
+   "start": 43.662,
+   "end": 47.448
+  },
+  {
+   "slide": 3,
+   "text": "And a remote is a copy of the repo somewhere else, usually on GitHub.",
+   "start": 47.95,
+   "end": 54.334
+  },
+  {
+   "slide": 4,
+   "text": "Before your first commit, tell Git who you are.",
+   "start": 54.659,
+   "end": 57.417
+  },
+  {
+   "slide": 4,
+   "text": "git config, dash dash global, user dot name, then your name in quotes.",
+   "start": 57.68,
+   "end": 61.827
+  },
+  {
+   "slide": 4,
+   "text": "Then the same for user dot email.",
+   "start": 62.252,
+   "end": 64.361
+  },
+  {
+   "slide": 4,
+   "text": "You do this once per machine, and every commit you make will carry your name.",
+   "start": 64.896,
+   "end": 69.433
+  }
+ ]
+}

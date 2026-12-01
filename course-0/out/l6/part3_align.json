@@ -1,0 +1,102 @@
+{
+ "mp3": "/home/claude/c00/out/l6/audio/part3.mp3",
+ "duration": 70.530563,
+ "sents": [
+  {
+   "slide": 9,
+   "text": "Three commands connect you to GitHub.",
+   "start": 0.0,
+   "end": 2.006
+  },
+  {
+   "slide": 9,
+   "text": "git clone, followed by a repo's web address, copies a whole project to your machine, history included.",
+   "start": 2.539,
+   "end": 9.074
+  },
+  {
+   "slide": 9,
+   "text": "git push sends your new commits up to GitHub.",
+   "start": 9.552,
+   "end": 12.357
+  },
+  {
+   "slide": 9,
+   "text": "And git pull brings down commits that others, or you on another machine, have pushed.",
+   "start": 12.834,
+   "end": 18.31
+  },
+  {
+   "slide": 10,
+   "text": "One rule protects you.",
+   "start": 18.887,
+   "end": 20.289
+  },
+  {
+   "slide": 10,
+   "text": "Never commit passwords, API keys, or large datasets.",
+   "start": 20.732,
+   "end": 24.934
+  },
+  {
+   "slide": 10,
+   "text": "List them in a file called dot gitignore, and Git will leave them alone.",
+   "start": 25.47,
+   "end": 29.734
+  },
+  {
+   "slide": 10,
+   "text": "Anything you push to a public repo, the whole world can read, and it stays in the history.",
+   "start": 30.351,
+   "end": 36.958
+  },
+  {
+   "slide": 11,
+   "text": "In the lab, you'll make a repository in Colab, commit twice, read your history, and clone a real project from GitHub.",
+   "start": 37.241,
+   "end": 45.923
+  },
+  {
+   "slide": 11,
+   "text": "Prompts and hints, never the full answer.",
+   "start": 46.267,
+   "end": 47.589
+  },
+  {
+   "slide": 12,
+   "text": "Let's recap.",
+   "start": 48.194,
+   "end": 49.003
+  },
+  {
+   "slide": 12,
+   "text": "Git saves every version of your work, and GitHub keeps a copy online.",
+   "start": 49.451,
+   "end": 53.848
+  },
+  {
+   "slide": 12,
+   "text": "Your daily loop is status, add, commit.",
+   "start": 54.408,
+   "end": 57.691
+  },
+  {
+   "slide": 12,
+   "text": "Clone copies a project, push sends your commits up, and pull brings new ones down.",
+   "start": 58.26,
+   "end": 61.591
+  },
+  {
+   "slide": 12,
+   "text": "And never commit secrets.",
+   "start": 61.937,
+   "end": 63.79
+  },
+  {
+   "slide": 12,
+   "text": "Take the quiz, and next time we look at installing software properly.",
+   "start": 64.255,
+   "end": 70.531
+  }
+ ]
+}
