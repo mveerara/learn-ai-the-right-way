@@ -1,0 +1,37 @@
+LEARN AI THE RIGHT WAY · SHORTS BATCH 1 (from Course 0)
+For each Short: upload the MP4, paste the title and description, and under "Related video"
+pick the full lesson named below. That puts a tappable link to the lesson on the Short itself.
+
+==================== S1_git_versions.mp4 (41 s) ====================
+Title: Still saving model_final_v2_REAL? Use Git instead #Shorts
+Related video: Git and GitHub for Complete Beginners | Course 0, Lesson 6
+Description:
+One file, every version saved, a note on each change. That's Git.
+Full lesson, free lab and quiz: https://youtu.be/VeAGd3Rw0nw
+#Git #LearnAI #Shorts
+
+==================== S2_one_space.mp4 (46 s) ====================
+Title: One space in this command can wipe your files #Shorts
+Related video: sudo and root in Linux | Course 0, Lesson 5
+Description:
+Before you press Enter on any sudo command, read the whole line.
+Full lesson, free lab and quiz: https://youtu.be/zoVtKfFzXkA
+#Linux #LearnAI #Shorts
+
+==================== S3_sudo_pip.mp4 (20 s) ====================
+Title: Never type sudo pip. Here's why #Shorts
+Related video: sudo and root in Linux | Course 0, Lesson 5
+Description:
+sudo pip changes the Python your operating system depends on. Use a virtual environment instead.
+Full lesson, free lab and quiz: https://youtu.be/zoVtKfFzXkA
+#Python #Linux #Shorts
+
+==================== S4_permission_denied.mp4 (23 s) ====================
+Title: Permission denied? The most common Linux error, explained #Shorts
+Related video: Linux File Permissions Explained | Course 0, Lesson 4
+Description:
+Your script won't run? It usually needs one command.
+Full lesson, free lab and quiz: https://youtu.be/pZo-gDkZxsI
+#Linux #LearnAI #Shorts
+
+Tip: post one a day rather than all four at once. Each Short is a fresh chance to be shown.

@@ -1,0 +1,38 @@
+[
+ {
+  "out": "out/S1_git_versions",
+  "src": "/home/claude/c00/out/l6/C0L6_Git_Commit_Push_Pull.mp4",
+  "start": 19.3,
+  "end": 57.0,
+  "hook": "Still saving model_final_v2_REAL?",
+  "kicker": "Git keeps every version, with a note",
+  "lesson": "Course 0, Lesson 6: Git and GitHub"
+ },
+ {
+  "out": "out/S2_one_space",
+  "src": "/home/claude/c00/out/l5/C0L5_sudo_root_staying_safe.mp4",
+  "start": 99.3,
+  "end": 142.0,
+  "hook": "One space can wipe your files",
+  "kicker": "Read before you sudo",
+  "lesson": "Course 0, Lesson 5: sudo, root and staying safe"
+ },
+ {
+  "out": "out/S3_sudo_pip",
+  "src": "/home/claude/c00/out/l5/C0L5_sudo_root_staying_safe.mp4",
+  "start": 82.3,
+  "end": 99.0,
+  "hook": "Never type sudo pip",
+  "kicker": "What it breaks, and the fix",
+  "lesson": "Course 0, Lesson 5: sudo, root and staying safe"
+ },
+ {
+  "out": "out/S4_permission_denied",
+  "src": "/home/claude/c00/out/l4/C0L4_Owners_and_Permissions.mp4",
+  "start": 139.3,
+  "end": 159.0,
+  "hook": "Permission denied? Read this",
+  "kicker": "The most common Linux error, explained",
+  "lesson": "Course 0, Lesson 4: Owners and permissions"
+ }
+]
